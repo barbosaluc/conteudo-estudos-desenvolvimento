@@ -4,21 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "bcb935937323a0ad",
+        "id": "4b3af9870aa34272",
         "type": "tabs",
         "children": [
           {
-            "id": "5738138c639e9b36",
+            "id": "de77b55536cbf566",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Builder.md",
+                "file": "Mensageria/_Glossário de estudos KAFKA.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Builder"
+              "title": "_Glossário de estudos KAFKA"
             }
           }
         ]
@@ -83,8 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 263.5,
-    "collapsed": true
+    "width": 263.5
   },
   "right": {
     "id": "ea556bcfc0e103b1",
@@ -211,18 +213,19 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "5738138c639e9b36",
+  "active": "de77b55536cbf566",
   "lastOpenFiles": [
+    "Certificado TLS.md",
+    "Mensageria/_Glossário de estudos KAFKA.md",
     "Arquitetura de software/Design Pattern/Observer.md",
     "Arquitetura de software/Design Pattern/Strategy.md",
-    "Builder.md",
+    "Arquitetura de software/Design Pattern/Builder.md",
     "Arquitetura de software/Criacionais (como criar objetos).md",
     "Arquitetura de software/_Glossário de estudos.md",
     "Arquitetura de software/Comportamentais (como objetos interagem).md",
     "recursão profunda.md",
     "Computação em nuvem/_Glossário de Cloud Computing — Básico ao Avançado.md",
     "Computação em nuvem/FaaS (Function as a Service).md",
-    "Certificado TLS.md",
     "Computação em nuvem/IaaS (Infrastructure as a Service).md",
     "Computação em nuvem/PaaS (Plataform as a Service).md",
     "Computação em nuvem/SaaS (Software as a Service).md",
@@ -242,7 +245,6 @@
     "Arquitetura de software/algoritmos de ordenação/Heap Sort.md",
     "Redes/TCP-IP.md",
     "Banco de dados/Índice Investido.md",
-    "Redes/UDP - User Datagram Protocol.md",
     "Arquitetura de software/algoritmos",
     "Arquitetura de software/algoritmos de ordenação",
     "Redes",
