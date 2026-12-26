@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mensageria/_Glossário de estudos KAFKA.md",
+                "file": "Arquitetura de software/Design Pattern/Builder.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,52 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "_Glossário de estudos KAFKA"
+              "title": "Builder"
+            }
+          },
+          {
+            "id": "7908d71dbea99ba8",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/padrão de projeto builder.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "padrão de projeto builder.excalidraw"
+            }
+          },
+          {
+            "id": "5f8398a7bb62675f",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/padrão de projeto builder.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "padrão de projeto builder.excalidraw"
+            }
+          },
+          {
+            "id": "623b81ca0e984825",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Arquitetura de software/Design Pattern/Builder.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Builder"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,13 +255,15 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "de77b55536cbf566",
+  "active": "7908d71dbea99ba8",
   "lastOpenFiles": [
-    "Certificado TLS.md",
+    "Arquitetura de software/Design Pattern/Builder.md",
+    "Excalidraw/padrão de projeto builder.excalidraw.md",
+    "Excalidraw",
     "Mensageria/_Glossário de estudos KAFKA.md",
+    "Certificado TLS.md",
     "Arquitetura de software/Design Pattern/Observer.md",
     "Arquitetura de software/Design Pattern/Strategy.md",
-    "Arquitetura de software/Design Pattern/Builder.md",
     "Arquitetura de software/Criacionais (como criar objetos).md",
     "Arquitetura de software/_Glossário de estudos.md",
     "Arquitetura de software/Comportamentais (como objetos interagem).md",
@@ -244,12 +288,10 @@
     "Arquitetura de software/Algoritmos de Ordenação e Busca.md",
     "Arquitetura de software/algoritmos de ordenação/Heap Sort.md",
     "Redes/TCP-IP.md",
-    "Banco de dados/Índice Investido.md",
     "Arquitetura de software/algoritmos",
     "Arquitetura de software/algoritmos de ordenação",
     "Redes",
     "BackEnd/Java",
-    "Excalidraw",
     "Nova pasta"
   ]
 }

@@ -24,3 +24,4 @@ Prós:
 - <font color="#de7802">Princípio de responsabilidade única</font> : Isola o código complexo de construção da lógica de negócio do produto.
 Contra:
 - <font color="#de7802">Aumento de complexidade</font> : Exige a criação de várias classes e interfaces novas (builders concretos, diretor , interfaces), o que pode complicar o código base do projeto.
+[[padrão de projeto builder.excalidraw]]
