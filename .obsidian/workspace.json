@@ -47,23 +47,6 @@
               "icon": "excalidraw-icon",
               "title": "padrão de projeto builder.excalidraw"
             }
-          },
-          {
-            "id": "623b81ca0e984825",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Arquitetura de software/Design Pattern/Builder.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Builder"
-            }
           }
         ],
         "currentTab": 1
