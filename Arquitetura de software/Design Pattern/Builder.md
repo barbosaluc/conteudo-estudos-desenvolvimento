@@ -14,7 +14,7 @@ Ele permite configurar apenas os atributos necessários, definir valores padrão
 - <font color="#de7802">Interface Builder</font> : Declara as etapas de construção comuns a todas as variações de builders.
 - <font color="#de7802">Builders Concretos</font> : Implementam as etapas especificadas na interface e montam o produto. Como builders diferentes podem produzir objetos que não compartilham uma interface comum (ex: um carro e o seu manual de instruções), o produto final é recuperado diretamente do builder concreto que o construiu.
 - <font color="#de7802">Produtos</font> : Os objetos complexos resultantes do processo.
-- <font color="#de7802">Diretor (opcional)</font> : Define a sequência exata em que as etapas de construção devem ser executas para e reutilizar configurações específicas do produto, escondendo os detalhes da montagem em relação ao cliente. 
+- <font color="#de7802">Diretor (opcional)</font> : Define a sequência exata em que as etapas de construção devem ser executas para reutilizar configurações específicas do produto, escondendo os detalhes da montagem em relação ao cliente. 
 - <font color="#de7802">Cliente</font> : Associa um objeto builder a um diretor e obtém o resultado final construído.
 
 ### 4. Prós e contras
@@ -25,3 +25,8 @@ Prós:
 Contra:
 - <font color="#de7802">Aumento de complexidade</font> : Exige a criação de várias classes e interfaces novas (builders concretos, diretor , interfaces), o que pode complicar o código base do projeto.
 [[padrão de projeto builder.excalidraw]]
+
+---
+#flashcards/arquitetura-de-software/design-pattern/builder 
+Qual o conceito do design pattern Builder?::O Builder é um padrão de projeto criacional que permite construir objetos complexos passo a passo, separando o processo de montagem da representação final.
+<!--SR:!2026-12-31,3,250-->

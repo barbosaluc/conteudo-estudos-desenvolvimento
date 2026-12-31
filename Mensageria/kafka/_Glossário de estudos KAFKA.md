@@ -14,3 +14,8 @@
 - <font color="#de7802">Clusters</font> : Um conjunto de um ou mais brokers que trabalham juntos. A distribuição dos brokers permite que o Kafka seja tolerante a falhas (se um broker cair, outros podem assumir suas responsabilidades) e altamente escalável (novos brokers podem ser adicionados para aumentar a capacidade).
 
 ### 2. Conceitos Essenciais
+##### 2.1 [[Tópicos (Topics)]]
+
+
+
+

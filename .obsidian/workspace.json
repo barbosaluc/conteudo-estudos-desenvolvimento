@@ -4,52 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "4b3af9870aa34272",
+        "id": "9b20dc0490885861",
         "type": "tabs",
         "children": [
           {
-            "id": "de77b55536cbf566",
+            "id": "383664c81c9b1fea",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Arquitetura de software/Design Pattern/Builder.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Builder"
-            }
-          },
-          {
-            "id": "7908d71dbea99ba8",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/padrão de projeto builder.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "padrão de projeto builder.excalidraw"
-            }
-          },
-          {
-            "id": "5f8398a7bb62675f",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Excalidraw/padrão de projeto builder.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "padrão de projeto builder.excalidraw"
+              "title": "Nova aba"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -83,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "strate",
+                "query": "builder",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -216,12 +184,11 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -238,12 +205,17 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "7908d71dbea99ba8",
+  "active": "7f3be64123c0abfc",
   "lastOpenFiles": [
-    "Arquitetura de software/Design Pattern/Builder.md",
+    "Mensageria/kafka/_Glossário de estudos KAFKA.md",
+    "Mensageria/kafka/Tópicos (Topics).md",
+    "Mensageria/kafka",
+    "Arquitetura de software/algoritmos de ordenação/Heap Sort.md",
     "Excalidraw/padrão de projeto builder.excalidraw.md",
+    "Arquitetura de software/Design Pattern/Builder.md",
+    "Arquitetura de software/algoritmos de ordenação/Counting Sort - Radix Sort.md",
+    "Arquitetura de software/algoritmos de ordenação/Bubble Sort.md",
     "Excalidraw",
-    "Mensageria/_Glossário de estudos KAFKA.md",
     "Certificado TLS.md",
     "Arquitetura de software/Design Pattern/Observer.md",
     "Arquitetura de software/Design Pattern/Strategy.md",
@@ -262,19 +234,13 @@
     "Arquitetura de software/Load Balancer.md",
     "Arquitetura de software/Estruturais (como compor objetos).md",
     "Arquitetura de software/algoritmos de ordenação/IntroSort (Introductory Sort).md",
-    "Arquitetura de software/algoritmos de ordenação/Counting Sort - Radix Sort.md",
     "Arquitetura de software/Websocket.md",
     "Arquitetura de software/Design Pattern",
     "Arquitetura de software/algoritmos/Design Pattern",
     "Design Patern",
-    "Array.md",
-    "Arquitetura de software/Algoritmos de Ordenação e Busca.md",
-    "Arquitetura de software/algoritmos de ordenação/Heap Sort.md",
-    "Redes/TCP-IP.md",
     "Arquitetura de software/algoritmos",
     "Arquitetura de software/algoritmos de ordenação",
     "Redes",
-    "BackEnd/Java",
-    "Nova pasta"
+    "BackEnd/Java"
   ]
 }
